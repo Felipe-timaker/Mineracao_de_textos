@@ -3,7 +3,6 @@ Projeto Acadêmico - Mineração de textos
 
 Integrantes:
 
--  Danilo Leal
 -  Felipe Paschoal
 -  Gabriel Freitas
 -  Matheus Resende
